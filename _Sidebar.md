@@ -1,1 +1,1 @@
-*[blog](README.md)
+[blog]()
