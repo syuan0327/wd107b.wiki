@@ -1,1 +1,1 @@
-[blog]()
+* [blog](https://github.com/syuan0327/wd107b/blob/master/execrise/ex1.html)
