@@ -1,3 +1,3 @@
 * [I](https://github.com/syuan0327/wd107b/blob/master/execrise/ex1.html)
-* [Love](Love)
+* [Love](https://www.youtube.com/watch?v=cLVKn4dzA6o)
 * [U](U)
